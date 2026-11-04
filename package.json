@@ -1,5 +1,5 @@
 {
-  "name": "1.-variables-and-constants",
+  "name": "OOP. Object Interfaces",
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
@@ -12,9 +12,9 @@
   "author": "",
   "license": "ISC",
   "type": "commonjs",
-  "devDependencies": {
-    "@types/node": "^24.10.1",
+   "devDependencies": {
+    "@types/node": "^26.6.6",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   }
 }

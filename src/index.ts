@@ -6,8 +6,8 @@ interface IUser {
 }
 
 let user1 = {
-    name: "Иван",
-    surname: "Иванов",
+    name: "Іван",
+    surname: "Іваненко",
     age: 20,
     getFullName: function (): string {
         return this.name + " " + this.surname;
@@ -16,8 +16,8 @@ let user1 = {
 show(user1);
 
 let user2 = {
-    name: "Петр",
-    surname: "Петров",
+    name: "Петро",
+    surname: "Петренко",
     getFullName: function (): string {
         return this.name + " " + this.surname;
     }
@@ -25,19 +25,19 @@ let user2 = {
 show(user2);
 
 let student = {
-    name: "Алексей",
-    surname: "Алексеев",
+    name: "Олексій",
+    surname: "Шкапенко",
     age: 30,
     rating: 12
 }
-// show(student); // Ошибка компиляции: интерфейс не полностью реализован
+// show(student); // Помилка компіляції: інтерфейс не повністю реалізований
 
 function show(user: IUser): void {
-    console.log("Имя: " + user.name);
-    console.log("Фамилия: " + user.surname);
+    console.log("Ім'я: " + user.name);
+    console.log("Прізвище: " + user.surname);
     if (user.age)
-        console.log("Возраст: " + user.age);
-    console.log("Полное имя: " + user.getFullName());
+        console.log("Вік: " + user.age);
+    console.log("Повне ім'я: " + user.getFullName());
 }
 
 interface Point {
@@ -46,4 +46,4 @@ interface Point {
 }
 let pt: Point = { x: 10, y: 20 };
 console.log("X: " + pt.x + "  Y: " + pt.y);
-//pt.x = 5; // Ошибка компиляции - свойство доступно только для чтения
+//pt.x = 5; // Помилка компіляції - властивість доступна лише для читання
